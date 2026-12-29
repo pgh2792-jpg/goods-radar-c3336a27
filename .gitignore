@@ -1,0 +1,4 @@
+site/
+previous/
+*.p12
+*.dpapi
